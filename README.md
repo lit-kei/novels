@@ -35,6 +35,7 @@
 - [ ] 11. 藪の中 — 芥川龍之介（語り手と主観）
 - [ ] 12. 夢十夜 — 夏目漱石（象徴・主題）
   - [x] 第三夜
+  - [x] 第七夜
 
 ### Phase 3 — 長い物語に慣れる（2〜3月）
 
@@ -84,7 +85,8 @@
 | 2026-12-01 | 鼻 | 芥川龍之介 | 約25分 | [review.md](reviews/002-hana/review.md) |
 | 2026-12-01 | 尾生の信 | 芥川龍之介 | 約10分 | [review.md](reviews/003-biseinoshin/review.md) |
 | 2026-12-02 | 葱 | 芥川龍之介 | 約35分 | [review.md](reviews/004-negi/review.md) |
-| 2026-12-04 | 夢十夜 第三夜 | 夏目漱石 | 未記録 | — |
+| 2026-12-04 | 夢十夜 第三夜 | 夏目漱石 | 約10分 | [review.md](reviews/005-yumejuya-3/review.md) |
+| 2026-12-04 | 夢十夜 第七夜 | 夏目漱石 | 約10分 | [review.md](reviews/006-yumejuya-7/review.md) |
 
 ## 記録方法
 
