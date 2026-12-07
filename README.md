@@ -57,7 +57,7 @@
 - [x] 羅生門（授業で既読・読書時間には含めない）
 - [x] 尾生の信
 - [x] 葱
-- [ ] 芋粥
+- [x] 芋粥
 - [ ] 煙管
 - [ ] ひょっとこ
 - [ ] 猿
@@ -87,6 +87,7 @@
 | 2026-12-02 | 葱 | 芥川龍之介 | 約35分 | [review.md](reviews/004-negi/review.md) |
 | 2026-12-04 | 夢十夜 第三夜 | 夏目漱石 | 約10分 | [review.md](reviews/005-yumejuya-3/review.md) |
 | 2026-12-04 | 夢十夜 第七夜 | 夏目漱石 | 約10分 | [review.md](reviews/006-yumejuya-7/review.md) |
+| 2026-12-05 | 芋粥 | 芥川龍之介 | 約60分 | [review.md](reviews/007-imogayu/review.md) |
 
 ## 記録方法
 
