@@ -58,7 +58,7 @@
 - [x] 尾生の信
 - [x] 葱
 - [x] 芋粥
-- [ ] 煙管
+- [x] 煙管
 - [ ] ひょっとこ
 - [ ] 猿
 - [ ] 野呂松人形
@@ -88,6 +88,7 @@
 | 2026-12-04 | 夢十夜 第三夜 | 夏目漱石 | 約10分 | [review.md](reviews/005-yumejuya-3/review.md) |
 | 2026-12-04 | 夢十夜 第七夜 | 夏目漱石 | 約10分 | [review.md](reviews/006-yumejuya-7/review.md) |
 | 2026-12-05 | 芋粥 | 芥川龍之介 | 約60分 | [review.md](reviews/007-imogayu/review.md) |
+| 2026-12-08 | 煙管 | 芥川龍之介 | 約30分 | [review.md](reviews/008-kiseru/review.md) |
 
 ## 記録方法
 
